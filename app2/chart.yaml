@@ -1,0 +1,13 @@
+apiVersion: v1
+name: sample-dep
+description: sample helm repo
+type: application
+version: 0.1.0 # helm version
+appVersion: "1.22"
+maintainers:
+  - name: karthik
+    mail: karthi.pasupula@gmail.com
+keywords:
+  - nginx
+  - demo
+  - kubernetes
